@@ -9,21 +9,21 @@ Faire une documentation approfondie
 Analyser et se familiariser
 
 ## Retour Sprint 0
-Le Bilan :
-	> - Les tâches réalisées :
-> 	Fusion des deux BD
-> 	Ajout de nouveau utilisateur
-> 	Api trouvée
-> 	Login Admin/Prof fonctionnel
-> 	Inscrit via l’API, ça se met dans les bonne BD
+### Le Bilan :
+	 ### - Les tâches réalisées :
+ 	* Fusion des deux BD
+* 	Ajout de nouveau utilisateur
+*  	Api trouvée
+* 	Login Admin/Prof fonctionnel
+*  	Inscrit via l’API, ça se met dans les bonne BD
 	
-	> - Les tâches en cours / ou à faire et pourquoi :
-> 	Login Etudiant
-> 	Crée une nouvelle BD
-> 	Crée un nouveau Scripte de BD
-> 	Quand login étudiant fait, inspection des pages nœud/graphes et aide graphe
-> 	Fusion du projet avec les différentes parties du groupe
-> 	Mettre sur GitHub le projet
+	 - Les tâches en cours / ou à faire et pourquoi :
+ 	* Login Etudiant
+*  	Crée une nouvelle BD
+*  	Crée un nouveau Scripte de BD
+*  	Quand login étudiant fait, inspection des pages nœud/graphes et aide graphe
+*  	Fusion du projet avec les différentes parties du groupe
+*  	Mettre sur GitHub le projet
 
 
 # # Sprint Rewiew 1
