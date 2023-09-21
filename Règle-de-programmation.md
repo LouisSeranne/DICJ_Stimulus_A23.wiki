@@ -6,7 +6,7 @@ Lorsqu'un changement est fait au code existant, un commentaire doit démontrer c
 
 Il est acceptable d'écrire des messages dans la console de l'application, mais garder les messages concis et direct
 
-Les `{}` devraient être placées après l'instruction comme ceci : 
+Les {} devraient être placées après l'instruction comme ceci : 
 	if(true)
 	{
 
