@@ -9,7 +9,7 @@ Il est acceptable d'écrire des messages dans la console de l'application, mais 
 Les {} devraient être placées après l'instruction comme ceci : 
 	if(true)
 	{
-
+            ///
 	}
 Les espaces dans une indentation devraient êtres de 4 espaces (par défaut dans Visual Studio 2022 avec la touche `Tab`)
 
