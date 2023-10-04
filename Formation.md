@@ -16,6 +16,7 @@ Voici le lien: [LINK](https://youtu.be/sHuuo9L3e5c?si=D2DvYzricUIdZBge)
 
 # Tuto Monaco Editor:
 Monaco Editor sert a quoi dans le projet? Il permet de mettre de la couleur dans les exercices Python
+
 J'ai installé le NuGet
 
 J'ai ajouté les 3 lignes de scripts suivantes dans StimulusFrontEnd/Pages/_Hosts.cshtml :
