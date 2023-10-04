@@ -14,8 +14,8 @@ Voici le lien: [LINK](https://learn.microsoft.com/en-us/aspnet/core/blazor/call-
 Pour être vraiment à l'aise avec Blazor, voici un exercice qui va te permettre de réellement comprendre Blazor, le projet Stimulus est similaire dans de nombreux points. Les créateurs du projet Stimulus, ils se sont servi de cette vidéo pour créer le projet.
 Voici le lien: [LINK](https://youtu.be/sHuuo9L3e5c?si=D2DvYzricUIdZBge)
 
-# Tuto création boutique Blazor(5heures):
-
-Voici le lien: [LINK](https://github.com/serdarciplak/BlazorMonaco)
+# Tuto Monaco Editor:
+Monaco Editor sert a quoi dans le projet? Il permet de mettre de la couleur dans les exercices Python
+Voici le dépôt Git que j'ai utilisé afin d'intégrer Monaco Editor dans le projet :  [LINK](https://github.com/serdarciplak/BlazorMonaco)
 
 
