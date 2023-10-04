@@ -1,9 +1,9 @@
 # Introduction a blazor:
-##Permet de découvrire, comprendre les bases de Blazor
+Permet de découvrire, comprendre les bases de Blazor
 [LINK](https://learn.microsoft.com/fr-fr/training/paths/build-web-apps-with-blazor/)
 
 # Tuto Microsoft/Crée sa premiere app blazor:
-##Après la théorie, la pratique! Crée ton premier projet avec la technologie Blazor  
+Après la théorie, la pratique! Crée ton premier projet avec la technologie Blazor  
 [LINK](https://dotnet.microsoft.com/en-us/learn/aspnet/blazor-tutorial)
 
 # Tuto API dans Blazor:
