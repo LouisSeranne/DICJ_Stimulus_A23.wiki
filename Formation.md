@@ -34,11 +34,11 @@ installé le NuGet
 
 ajouté les 3 lignes de scripts suivantes dans StimulusFrontEnd/Pages/_Hosts.cshtml :
 
-* `<script src="_content/BlazorMonaco/jsInterop.js"></script>`
-* `<script src="_content/BlazorMonaco/lib/monaco-editor/min/vs/loader.js"></script>`
-* `<script src="_content/BlazorMonaco/lib/monaco-editor/min/vs/editor/editor.main.js"></script>`op.js"></script>`
-* `<script src="_content/BlazorMonaco/lib/monaco-editor/min/vs/loader.js"></script>`
-* `<script src="_content/BlazorMonaco/lib/monaco-editor/min/vs/editor/editor.main.js"></script>`
+`<script src="_content/BlazorMonaco/jsInterop.js"></script>`
+`<script src="_content/BlazorMonaco/lib/monaco-editor/min/vs/loader.js"></script>`
+`<script src="_content/BlazorMonaco/lib/monaco-editor/min/vs/editor/editor.main.js"></script>`op.js"></script>`
+`<script src="_content/BlazorMonaco/lib/monaco-editor/min/vs/loader.js"></script>`
+`<script src="_content/BlazorMonaco/lib/monaco-editor/min/vs/editor/editor.main.js"></script>`
 
 ajouté les 3 usings suivants dans `StimulusFrontEnd/Components/TheorieComponents/Exercice` :
 
