@@ -1,4 +1,7 @@
-## Comment trouver la page css général:
+# Comment trouver la page css général:
+**Ce CSS devrait être utilisée pour modifier des classes qui sont utilisées dans différentes pages, telles que : body ou btn-primary (une classe de Bootstrap).**
+
+Pour les futurs programmeurs de l'équipe maintenance, si possible, essayé de ranger toutes les classes qui sont utilisées seulement dans une seule page et qui va être utilisées seulement dans une page dans le css de leur page. Les programmeurs qui ont initié le projet n'ont pas respecté l'objectif initial de site.css
 
 La css du projet est un peu "spécial", la plus part du css de l'application est dans: StimulusFrontEnd/wwwroot/css/site.css
 
