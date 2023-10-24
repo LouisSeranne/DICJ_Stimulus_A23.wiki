@@ -8,9 +8,12 @@ Le css du projet est un peu "spécial", la plus part du css de l'application est
 
 ![csslien](https://github.com/LouisSeranne/DICJ_Stimulus_A23/assets/89397648/5cbe283a-5ba3-436e-a6de-9516085b48ad)
 
-Il existe d'autre page css, la plus part possède des classes différentes
+Il existe d'autre page css, la plus part possède des classes différentes:
+![logincss](https://github.com/LouisSeranne/DICJ_Stimulus_A23/assets/89397648/380f4ad1-725e-4611-b4d8-fe407107c548)
 
-## Comment lire et changer les classes css:
+Normalement la page CSS d'une page, elle doit contenir toute les classes CSS unique de la page
+
+# Comment lire et changer les classes css:
 
 Site.css ce présente comme ca:
 
