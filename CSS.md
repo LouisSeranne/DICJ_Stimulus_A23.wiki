@@ -30,3 +30,5 @@ permet de ranger les classes css, les regrouper ensemble
 
 A la fin de la classes mettez une autre "barrière" comme ca: 
 /*////////////////////////////////////////////////////////*/
+
+Problème rencontré: lors de la fusion avant mon départ de l'équipe, mon merge, le projet a jour et le projet de l'équipe évolution. Cela a tout cassé la page css.   
