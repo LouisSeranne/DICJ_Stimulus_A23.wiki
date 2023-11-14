@@ -43,5 +43,91 @@ Puis dans la section code, ajouté un `StandaloneEditorConstructionOptions Edito
 
 Voici le dépôt Git que j'ai utilisé afin d'intégrer Monaco Editor dans le projet :  [LINK](https://github.com/serdarciplak/BlazorMonaco)
 
+# Interpréteur Python
+Technologies utilisées:
+StimulusAPI:
+* SSHNET ([GitHub](https://github.com/sshnet/SSH.NET)) ([NuGet](https://www.nuget.org/packages/SSH.NET/2023.0.0?_src=template))
+* Serveur Linux (Ip: 10.10.10.100 ; Nom d'utilisateur: tech ; Mot de passe: jambon1723! ; Moyen de connexion : SSH) 
+StimulusFrontEnd:
+* Pas de nouvelles technologies
 
+Méthode d'utilisation:
+* Inclure le package Renci.SshNet
 
+Exemples d'utilisation:
+* Connexion SSH:
+```cs
+using (SshClient client = new SshClient(host, username, password))
+{
+    client.Connect();
+    client.RunCommand("commande");
+    client.Disconnect();
+}
+
+```
+
+* Transmettre des fichier via SCP
+```cs
+using (var scp = new ScpClient(host, username, password))
+{
+    scp.Connect();
+    using (var fileStream = new FileStream("file/to/upload", FileMode.Open))
+    {
+        scp.Upload(fileStream, "path/to/remote/file");
+    }
+
+    using (var fileStream = System.IO.File.Create("path/to/local/folder"))
+    {
+        scp.Download("file/to/download", fileStream);
+    }
+    scp.Disconnect();
+}
+```
+
+* Envoi de fichier intégré dans une connexion ssh
+```cs
+using (SshClient client = new SshClient(host, username, password))
+{
+    client.Connect();
+    client.RunCommand("commande");
+    using (var scp = new ScpClient(client.ConnectionInfo))
+    {
+        scp.Connect();
+        using (var fileStream = new FileStream("path/to/file", FileMode.Open))
+        {
+            scp.Upload(fileStream, "path/to/remote/file");
+        }
+        scp.Disconnect();
+    }
+    client.RunCommand("commande");
+    client.Disconnect();
+}
+```
+
+* Contenu du serveur Linux:
+Le serveur Linux contient les fichiers suivants:
+```
+├── base
+│   ├── container.sh
+│   ├── Dockerfile
+│   ├── start.sh
+```
+Descriptif du contenu des fichiers:
+* container.sh : 
+  * Construit une image Docker
+  * Lance un conteneur Docker
+* Dockerfile:
+  * Sert à construire l'image
+  * importe Python
+  * Créé un dossier virtuel d’exécution
+  * Copie le fichier Python dans le dossier virtuel
+  * Exécute le script
+* start.sh
+  * Lance le script container.sh avec un timeout de 3s
+  * Supprime le conteneur Docker créé
+
+Exemple d'utilisation:
+```console
+./start.sh NomConteneur
+```
+**Il faut *impérativement* un NomConteneur dans la commande**
