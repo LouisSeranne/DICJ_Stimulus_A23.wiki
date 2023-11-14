@@ -112,22 +112,30 @@ Le serveur Linux contient les fichiers suivants:
 │   ├── Dockerfile
 │   ├── start.sh
 ```
-Descriptif du contenu des fichiers:
+Contenu des fichiers:
 * container.sh : 
-  * Construit une image Docker
-  * Lance un conteneur Docker
-* Dockerfile:
-  * Sert à construire l'image
-  * importe Python
-  * Créé un dossier virtuel d’exécution
-  * Copie le fichier Python dans le dossier virtuel
-  * Exécute le script
-* start.sh
-  * Lance le script container.sh avec un timeout de 3s
-  * Supprime le conteneur Docker créé
+```sh
+#!/bin/bash
+container_name=$1
+docker build -t interpreteur .
+docker run --name "$container_name" interpreteur > output"_$container_name".txt 2>$1
+```
+* Dockerfile :
+```sh
+FROM python:latest
+WORKDIR /app
+COPY main.py /app/
+CMD ["python", "main.py"]
+```
+* start.sh :
+```
+container_name=$1
+timeout 3 ./container.sh "$container_name"
+docker rm -f "$container_name"
+```
 
 Exemple d'utilisation:
-```console
+```sh
 ./start.sh NomConteneur
 ```
 **Il faut *impérativement* un NomConteneur dans la commande**
