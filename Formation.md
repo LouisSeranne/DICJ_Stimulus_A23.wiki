@@ -44,11 +44,11 @@ Puis dans la section code, ajouté un `StandaloneEditorConstructionOptions Edito
 Voici le dépôt Git que j'ai utilisé afin d'intégrer Monaco Editor dans le projet :  [LINK](https://github.com/serdarciplak/BlazorMonaco)
 
 # Interpréteur Python
-Technologies utilisées:
-StimulusAPI:
+Technologies utilisées:  
+StimulusAPI:  
 * SSHNET ([GitHub](https://github.com/sshnet/SSH.NET)) ([NuGet](https://www.nuget.org/packages/SSH.NET/2023.0.0?_src=template))
 * Serveur Linux (Ip: 10.10.10.100 ; Nom d'utilisateur: tech ; Mot de passe: jambon1723! ; Moyen de connexion : SSH) 
-StimulusFrontEnd:
+StimulusFrontEnd:  
 * Pas de nouvelles technologies
 
 Méthode d'utilisation:
